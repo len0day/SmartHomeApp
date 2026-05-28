@@ -1,0 +1,36 @@
+# Claude Code
+.claude/
+.omc/
+
+# Build
+build/
+.gradle/
+*.apk
+*.aab
+*.apk.bak
+*.apk.signature
+
+# Android
+/.idea/
+/*.iml
+/local.properties
+/.gradle
+/captures
+/.externalNativeBuild
+/.cxx
+*.dex
+*.class
+*.jar
+*.log
+
+# Local configuration
+*.local.properties
+secrets.properties
+credentials.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug
+*.log

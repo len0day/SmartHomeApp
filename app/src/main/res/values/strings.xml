@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">智能家居</string>
+
+    <!-- 通用 -->
+    <string name="close">关闭</string>
+    <string name="settings">设置</string>
+    <string name="edit">编辑</string>
+    <string name="unbind">解绑</string>
+    <string name="bind">绑定</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="refresh">刷新</string>
+
+    <!-- 配置 -->
+    <string name="no_config_title">未配置 Home Assistant</string>
+    <string name="no_config_message">请先配置 HA 地址和 Token\n才能开始使用智能家居控制</string>
+    <string name="setup_now">立即配置</string>
+
+    <!-- 设备 -->
+    <string name="bound_devices">已绑定设备</string>
+    <string name="discover_devices">发现设备</string>
+    <string name="scan_devices">🔍 扫描设备</string>
+    <string name="no_discovered_devices">没有发现新设备</string>
+    <string name="no_bound_devices">还没有绑定任何设备</string>
+    <string name="bind_device">绑定设备</string>
+    <string name="edit_device">编辑设备</string>
+    <string name="device_control">设备控制</string>
+    <string name="confirm_unbind">确认解绑</string>
+    <string name="confirm_unbind_message">确定要解绑 %s 吗？</string>
+
+    <!-- 设备能力 -->
+    <string name="capability_light">灯光</string>
+    <string name="capability_climate">温控</string>
+    <string name="capability_switch">开关</string>
+    <string name="capability_cover">窗帘</string>
+    <string name="capability_fan">风扇</string>
+    <string name="capability_humidifier">加湿器</string>
+    <string name="capability_sensor">传感器</string>
+
+    <!-- 设备模式 -->
+    <string name="mode_standby">待机</string>
+    <string name="mode_vent">换气</string>
+    <string name="mode_airflow">吹风</string>
+    <string name="mode_dry">干燥</string>
+    <string name="mode_heat">AI恒温</string>
+    <string name="mode_deodorize">除臭</string>
+
+    <!-- HA 状态 -->
+    <string name="ha_connection">Home Assistant 连接</string>
+    <string name="online">在线</string>
+    <string name="offline">离线</string>
+
+    <!-- 小米集成 -->
+    <string name="xiaomi_integration">米家集成</string>
+    <string name="not_bound">未绑定</string>
+    <string name="bound">已绑定</string>
+    <string name="install">安装</string>
+    <string name="configure">配置</string>
+    <string name="unbinding">正在解绑…</string>
+    <string name="confirm_xiaomi_unbind">确认解绑</string>
+    <string name="confirm_xiaomi_unbind_message">确定要解绑米家账号吗？这将移除所有米家设备。</string>
+    <string name="xiaomi_unbind_success">已解除米家绑定</string>
+    <string name="xiaomi_unbind_failed">解绑失败: %s</string>
+
+    <!-- 安全等级 -->
+    <string name="safety_level_legend">设备安全等级说明</string>
+    <string name="safety_safe">安全</string>
+    <string name="safety_moderate">需注意</string>
+    <string name="safety_restricted">只读</string>
+</resources>
